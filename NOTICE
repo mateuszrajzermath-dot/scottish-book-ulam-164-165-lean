@@ -1,0 +1,8 @@
+Ulam's Problems 164 and 165 in Lean 4
+Copyright 2026 Mateusz Rajzer
+
+The Lean source code is distributed under the Apache License, Version 2.0.
+The accompanying manuscript PDF retains its Zenodo license.
+Mathlib and other external dependencies retain their respective licenses.
+
+The Lean proofs were generated with the assistance of Aristotle (Harmonic).

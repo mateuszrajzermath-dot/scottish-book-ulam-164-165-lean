@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the accompanying preprint."
+title: "Ulam's Problems 164 and 165 in Lean 4"
+type: software
+authors:
+  - family-names: Rajzer
+    given-names: Mateusz
+version: 1.0.0
+license: Apache-2.0
