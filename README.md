@@ -1,4 +1,4 @@
-# Solutions to Ulam's Problems 164 and 165 from the Scottish Book — Lean 4 Formalization
+﻿# Solutions to Ulam's Problems 164 and 165 from the Scottish Book — Lean 4 Formalization
 
 This project accompanies Mateusz Rajzer's preprint,
 *Solutions to Ulam's Problems 164 and 165 from the Scottish Book* (2026).
@@ -158,6 +158,7 @@ not the historical question of priority.
 
 Mateusz Rajzer, *Solutions to Ulam's Problems 164 and 165 from the
 Scottish Book*, preprint, 2026.
+[DOI: 10.5281/zenodo.25448935](https://doi.org/10.5281/zenodo.25448935).
 
 ## Acknowledgements and AI assistance
 
@@ -173,3 +174,4 @@ preprint.
 The Lean source code is licensed under the [Apache License 2.0](LICENSE).
 The manuscript PDF retains its Zenodo license.
 See [NOTICE](NOTICE).
+
